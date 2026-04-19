@@ -1,0 +1,2 @@
+# Edupulse
+student management app
